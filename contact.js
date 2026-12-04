@@ -1,6 +1,6 @@
 // Contact form: opens the visitor's email app with the message filled in.
 // Change SHOP_EMAIL to the address that should receive enquiries.
-var SHOP_EMAIL = 'hello@nabifashion.shop';
+var SHOP_EMAIL = 'P0349622@gmail.com';
 (function () {
   var form = document.getElementById('contact-form');
   if (!form) return;
